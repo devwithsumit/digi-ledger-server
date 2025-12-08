@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Configuration;
 import com.ulisesbocchio.jasyptspringboot.annotation.EnableEncryptableProperties;
 
 @Configuration
-// @EnableEncryptableProperties
+@EnableEncryptableProperties
 public class AppConfig {
 
 	@Bean
