@@ -63,9 +63,9 @@ CREATE TABLE IF NOT EXISTS monthly_record (
   rent_snapshot NUMERIC(12,2),   -- snapshot from OccupancyRecord when created
   rent_status VARCHAR(20) DEFAULT 'UNPAID',        -- PAID / UNPAID
   electricity_status VARCHAR(20) DEFAULT 'UNPAID',
-  previous_unit INTEGER;
-  electricity_bill NUMERIC(12,2);
-  payment_date DATE;
+  previous_unit INTEGER,
+  electricity_bill NUMERIC(12,2),
+  payment_date DATE,
   notes TEXT,
   created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
